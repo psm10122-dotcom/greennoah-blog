@@ -1,0 +1,21 @@
+{
+  "name": "greennoah-blog",
+  "version": "4.0.0",
+  "private": true,
+  "description": "그린노아 현장 → 블로그·인스타·스레드 초안 파이프라인",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "new": "node scripts/new.mjs",
+    "photos": "node scripts/photos.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "exif-reader": "^2.0.3",
+    "heic-convert": "^2.1.0",
+    "sharp": "^0.35.6"
+  }
+}
